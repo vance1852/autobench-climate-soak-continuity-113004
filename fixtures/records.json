@@ -1,0 +1,131 @@
+{
+  "chambers": {
+    "C1": {
+      "line": "R",
+      "need": 4
+    },
+    "C2": {
+      "line": "R",
+      "need": 4
+    },
+    "C3": {
+      "line": "S",
+      "need": 4
+    }
+  },
+  "limits": {
+    "R": 6,
+    "S": 5
+  },
+  "trials": {
+    "A": {
+      "held": 5,
+      "maxTransit": 1,
+      "target": [
+        -8,
+        -4
+      ],
+      "nodes": [
+        "core",
+        "shell"
+      ]
+    },
+    "B": {
+      "held": 4,
+      "maxTransit": 2,
+      "target": [
+        -8,
+        -4
+      ],
+      "nodes": [
+        "core"
+      ]
+    }
+  },
+  "events": [
+    {
+      "device": "A",
+      "kind": "temp",
+      "chamber": "C1",
+      "node": "core",
+      "span": [
+        1,
+        4
+      ],
+      "value": [
+        -7,
+        -5
+      ]
+    },
+    {
+      "device": "A",
+      "kind": "temp",
+      "chamber": "C1",
+      "node": "shell",
+      "span": [
+        2,
+        5
+      ],
+      "value": [
+        -7,
+        -6
+      ]
+    },
+    {
+      "device": "C1",
+      "kind": "door",
+      "state": "open",
+      "at": 4
+    },
+    {
+      "device": "C2",
+      "kind": "accepted",
+      "car": "A",
+      "at": 5
+    },
+    {
+      "device": "B",
+      "kind": "temp",
+      "chamber": "C1",
+      "node": "core",
+      "span": [
+        4,
+        7
+      ],
+      "value": [
+        -7,
+        -5
+      ]
+    },
+    {
+      "device": "A",
+      "kind": "arrived",
+      "chamber": "C2",
+      "at": 6
+    },
+    {
+      "device": "A",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "core",
+      "span": [
+        6,
+        8
+      ],
+      "value": [
+        -5,
+        -3
+      ]
+    }
+  ],
+  "alternate": {
+    "C2": {
+      "pace": "slow",
+      "need": 2,
+      "settle": 2
+    },
+    "C3": {
+      "settle": 1
+    }
+  }
+}
