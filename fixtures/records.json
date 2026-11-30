@@ -89,8 +89,8 @@
       "chamber": "C1",
       "node": "core",
       "span": [
-        4,
-        7
+        5,
+        9
       ],
       "value": [
         -7,
@@ -127,5 +127,41 @@
     "C3": {
       "settle": 1
     }
-  }
+  },
+  "later": [
+    {
+      "device": "C1",
+      "kind": "door",
+      "state": "closed",
+      "at": 5
+    },
+    {
+      "device": "A",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "core",
+      "span": [
+        9,
+        14
+      ],
+      "value": [
+        -7,
+        -5
+      ]
+    },
+    {
+      "device": "A",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "shell",
+      "span": [
+        9,
+        14
+      ],
+      "value": [
+        -7,
+        -5
+      ]
+    }
+  ]
 }
