@@ -1,0 +1,62 @@
+{
+  "batchId": "batch-002",
+  "chambers": {
+    "C1": { "line": "R", "need": 4 },
+    "C2": { "line": "R", "need": 4 },
+    "C3": { "line": "S", "need": 4 }
+  },
+  "limits": { "R": 6, "S": 5 },
+  "trials": {
+    "C": { "held": 4, "maxTransit": 1, "target": [-8, -4], "nodes": ["core"] },
+    "D": { "held": 3, "maxTransit": 2, "target": [-8, -4], "nodes": ["core", "shell"] }
+  },
+  "events": [
+    { "device": "C3", "kind": "door", "state": "open", "at": 1 },
+    { "device": "C3", "kind": "door", "state": "closed", "at": 2 },
+    { "device": "C", "kind": "arrived", "chamber": "C3", "at": 2 },
+    {
+      "device": "C",
+      "kind": "temp",
+      "chamber": "C3",
+      "node": "core",
+      "span": [3, 7],
+      "value": [-7, -5]
+    },
+    { "device": "D", "kind": "arrived", "chamber": "C2", "at": 3 },
+    { "device": "C2", "kind": "setpoint", "car": "D", "at": 4, "target": [-8, -4] },
+    {
+      "device": "D",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "core",
+      "span": [4, 8],
+      "value": [-3, -1]
+    },
+    {
+      "device": "D",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "shell",
+      "span": [4, 8],
+      "value": [-6, -4]
+    }
+  ],
+  "later": [
+    {
+      "device": "D",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "core",
+      "span": [9, 12],
+      "value": [-7, -5]
+    },
+    {
+      "device": "D",
+      "kind": "temp",
+      "chamber": "C2",
+      "node": "shell",
+      "span": [9, 12],
+      "value": [-7, -5]
+    }
+  ]
+}
